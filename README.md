@@ -72,7 +72,7 @@
 | `0109010001` | 线稿故事（Line Story） | `0109010001-line-story` | 原创 | 16:9 | 30 s（默认，按内容伸缩） | 已发布（MotionGit，[作品页](https://motiongit.com/@fangcs/0109010001-line-story)，v0.2.3，2026-11-24 过审） | mg-commercial | 暗底金线逐笔生长＋旁白驱动分幕，内容有多少画多少；见 [docs/line-story.md](docs/line-story.md) |
 | `0110010001` | 3D粒子_逆转乾坤 | `0110010001-particle-arrow-illusion` | 原创 | 9:16 | 15 s（固定，无缝循环） | 已发布（MotionGit，[作品页](https://motiongit.com/@fangcs/0110010001-particle-arrow-illusion)，v0.1.0，2026-11-24 过审） | mg-commercial | 双稳态旋转错觉：移动视线焦点即逆转；即时设计与推荐，arrow/rings 仅为预置方案；见 [docs/particle-arrow-illusion.md](docs/particle-arrow-illusion.md) |
 | `0109020001` | 线稿故事（竖屏） | `0109020001-letter-story` | 原创 | 9:16 | 30 s（默认，15–48 s 按内容伸缩） | 已发布（MotionGit，[作品页](https://motiongit.com/@fangcs/0109020001-letter-story)，v0.2.0，2026-11-27 过审） | mg-commercial | 竖屏版线稿故事：金线暗底逐笔生长，幕数与时长随内容编排；见资产仓 `0109020001_线稿故事（竖屏）/docs/store-readme.md` |
-| `0111010001` | 手机相册卡点 | `0111010001-album-beat` | 原创 | 4:5（1080×1350） | 15.75 s（默认，13.25–22.25 s range） | 已发布（MotionGit，[作品页](https://motiongit.com/@fangcs/0111010001-album-beat)，v0.1.3，2026-11-26 上线） | mg-personal | 实体手机纵深俯冲开场、照片拼贴墙、每半秒一拍；自带 BGM，换照片即出片 |
+| `0111010001` | 手机相册卡点 | `0111010001-album-beat` | 原创 | 4:5（1080×1350） | 15.75 s（默认，13.25–22.25 s range） | 已发布（MotionGit，[作品页](https://motiongit.com/@fangcs/0111010001-album-beat)，v0.2.0，2026-11-29 升版上线；首发 v0.1.3 于 2026-11-26） | mg-personal | 实体手机纵深俯冲开场、照片拼贴墙、每半秒一拍；音频/BGM 驱动升级，换照片即出片 |
 
 ### 动效片段（motion-fragment）
 
